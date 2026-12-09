@@ -47,13 +47,25 @@ def cmd_simular() -> None:
     print(json.dumps(resumo, ensure_ascii=False))
 
 
-def cmd_dia(dia: str) -> None:
+def verificar_dia(dia: str) -> int:
+    """Contratos do dia, gravados no histórico (rodar de novo troca o dia, não duplica)."""
     h = simular(TRABALHO / "dias", [dia])
-    anterior = pd.read_csv(HISTORICO, dtype=str, keep_default_na=False) if HISTORICO.exists() else pd.DataFrame()
-    junto = pd.concat([anterior[anterior.get("dia", pd.Series(dtype=str)) != dia] if len(anterior) else anterior, h], ignore_index=True)
-    _gravar_historico(junto)
-    print(f"{dia}: {(h['resultado'] == 'passed').sum()} de {len(h)} aprovadas; avisos: {_avisar(junto, [dia])}")
+    h["valor"] = h["valor"].astype(float).round(2)
+    anterior = pd.read_csv(HISTORICO, keep_default_na=False) if HISTORICO.exists() else pd.DataFrame(columns=h.columns)
+    _gravar_historico(pd.concat([anterior[anterior["dia"] != dia], h], ignore_index=True))
+    return int((h["resultado"] != "passed").sum())
+
+
+def avisar_dia(dia: str) -> int:
+    return _avisar(pd.read_csv(HISTORICO, keep_default_na=False), [dia])
+
+
+def atualizar_grade() -> None:
+    relatorio.grade(pd.read_csv(HISTORICO, keep_default_na=False), RAIZ / "relatorio" / "grade.png")
 
 
 if __name__ == "__main__":
-    {"simular": lambda: cmd_simular(), "dia": lambda: cmd_dia(sys.argv[2])}[sys.argv[1]]()
+    if sys.argv[1] == "simular":
+        cmd_simular()
+    else:  # dia AAAA-MM-DD
+        print(f"{sys.argv[2]}: {verificar_dia(sys.argv[2])} checagem(ns) sem aprovação; avisos: {avisar_dia(sys.argv[2])}")

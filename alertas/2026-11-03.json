@@ -1,0 +1,48 @@
+{
+  "dia": "2026-11-03",
+  "titulo": "Qualidade de dados 03/11: 3 falha(s), 3 nova(s)",
+  "itens": [
+    {
+      "tabela": "contas",
+      "checagem": "contas/freshness",
+      "o_que": "carga com menos de 2 h",
+      "valor": 25.0,
+      "situacao": "nova"
+    },
+    {
+      "tabela": "oportunidades",
+      "checagem": "oportunidades/freshness",
+      "o_que": "carga com menos de 2 h",
+      "valor": 25.0,
+      "situacao": "nova"
+    },
+    {
+      "tabela": "assinaturas",
+      "checagem": "assinaturas/freshness",
+      "o_que": "carga com menos de 2 h",
+      "valor": 25.0,
+      "situacao": "nova"
+    }
+  ],
+  "nao_avaliadas": 0,
+  "slack": {
+    "text": "Qualidade de dados 03/11: 3 falha(s), 3 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 03/11: 3 falha(s), 3 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*contas* · carga com menos de 2 h (`contas/freshness`) · valor 25.0 · _nova_\n*oportunidades* · carga com menos de 2 h (`oportunidades/freshness`) · valor 25.0 · _nova_\n*assinaturas* · carga com menos de 2 h (`assinaturas/freshness`) · valor 25.0 · _nova_"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 03/11: 3 falha(s), 3 nova(s)\n\ncontas · carga com menos de 2 h (contas/freshness) · valor 25.0 · nova\noportunidades · carga com menos de 2 h (oportunidades/freshness) · valor 25.0 · nova\nassinaturas · carga com menos de 2 h (assinaturas/freshness) · valor 25.0 · nova"
+}

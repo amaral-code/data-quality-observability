@@ -1,0 +1,41 @@
+{
+  "dia": "2026-11-09",
+  "titulo": "Qualidade de dados 09/11: 2 falha(s), 2 nova(s)",
+  "itens": [
+    {
+      "tabela": "contas",
+      "checagem": "contas/duplicate/source_lead_id",
+      "o_que": "uma conta por lead (pega a mesma empresa com outra chave)",
+      "valor": 20.0,
+      "situacao": "nova"
+    },
+    {
+      "tabela": "contas",
+      "checagem": "contas/row_count",
+      "o_que": "não encolhe e cresce até 1% sobre ontem",
+      "valor": 1630.0,
+      "situacao": "nova"
+    }
+  ],
+  "nao_avaliadas": 0,
+  "slack": {
+    "text": "Qualidade de dados 09/11: 2 falha(s), 2 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 09/11: 2 falha(s), 2 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*contas* · uma conta por lead (pega a mesma empresa com outra chave) (`contas/duplicate/source_lead_id`) · valor 20.0 · _nova_\n*contas* · não encolhe e cresce até 1% sobre ontem (`contas/row_count`) · valor 1630.0 · _nova_"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 09/11: 2 falha(s), 2 nova(s)\n\ncontas · uma conta por lead (pega a mesma empresa com outra chave) (contas/duplicate/source_lead_id) · valor 20.0 · nova\ncontas · não encolhe e cresce até 1% sobre ontem (contas/row_count) · valor 1630.0 · nova"
+}

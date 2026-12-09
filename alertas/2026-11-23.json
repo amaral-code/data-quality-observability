@@ -1,0 +1,34 @@
+{
+  "dia": "2026-11-23",
+  "titulo": "Qualidade de dados 23/11: 1 falha(s), 1 nova(s)",
+  "itens": [
+    {
+      "tabela": "contas",
+      "checagem": "contas/missing/city",
+      "o_que": "No missing values",
+      "valor": 30.0,
+      "situacao": "nova"
+    }
+  ],
+  "nao_avaliadas": 0,
+  "slack": {
+    "text": "Qualidade de dados 23/11: 1 falha(s), 1 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 23/11: 1 falha(s), 1 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*contas* · No missing values (`contas/missing/city`) · valor 30.0 · _nova_"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 23/11: 1 falha(s), 1 nova(s)\n\ncontas · No missing values (contas/missing/city) · valor 30.0 · nova"
+}

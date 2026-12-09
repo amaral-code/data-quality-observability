@@ -1,0 +1,34 @@
+{
+  "dia": "2026-11-25",
+  "titulo": "Qualidade de dados 25/11: 1 falha(s), 1 nova(s)",
+  "itens": [
+    {
+      "tabela": "assinaturas",
+      "checagem": "assinaturas/failed_rows",
+      "o_que": "cancelada tem fim, e o fim não vem antes do início",
+      "valor": 10.0,
+      "situacao": "nova"
+    }
+  ],
+  "nao_avaliadas": 0,
+  "slack": {
+    "text": "Qualidade de dados 25/11: 1 falha(s), 1 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 25/11: 1 falha(s), 1 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*assinaturas* · cancelada tem fim, e o fim não vem antes do início (`assinaturas/failed_rows`) · valor 10.0 · _nova_"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 25/11: 1 falha(s), 1 nova(s)\n\nassinaturas · cancelada tem fim, e o fim não vem antes do início (assinaturas/failed_rows) · valor 10.0 · nova"
+}

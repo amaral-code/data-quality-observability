@@ -1,0 +1,41 @@
+{
+  "dia": "2026-11-20",
+  "titulo": "Qualidade de dados 20/11: 2 falha(s), 2 nova(s)",
+  "itens": [
+    {
+      "tabela": "oportunidades",
+      "checagem": "oportunidades/contrato",
+      "o_que": "contrato rodou sem erro",
+      "valor": null,
+      "situacao": "nova"
+    },
+    {
+      "tabela": "oportunidades",
+      "checagem": "oportunidades/schema",
+      "o_que": "Schema matches expected structure",
+      "valor": 2.0,
+      "situacao": "nova"
+    }
+  ],
+  "nao_avaliadas": 14,
+  "slack": {
+    "text": "Qualidade de dados 20/11: 2 falha(s), 2 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 20/11: 2 falha(s), 2 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*oportunidades* · contrato rodou sem erro (`oportunidades/contrato`) · valor - · _nova_\n*oportunidades* · Schema matches expected structure (`oportunidades/schema`) · valor 2.0 · _nova_\n14 checagem(ns) não avaliada(s): o contrato não rodou inteiro"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 20/11: 2 falha(s), 2 nova(s)\n\noportunidades · contrato rodou sem erro (oportunidades/contrato) · valor - · nova\noportunidades · Schema matches expected structure (oportunidades/schema) · valor 2.0 · nova\n14 checagem(ns) não avaliada(s): o contrato não rodou inteiro"
+}

@@ -1,0 +1,34 @@
+{
+  "dia": "2026-11-18",
+  "titulo": "Qualidade de dados 18/11: 1 falha(s), 1 nova(s)",
+  "itens": [
+    {
+      "tabela": "assinaturas",
+      "checagem": "assinaturas/invalid/account_id",
+      "o_que": "conta existe",
+      "valor": 12.0,
+      "situacao": "nova"
+    }
+  ],
+  "nao_avaliadas": 0,
+  "slack": {
+    "text": "Qualidade de dados 18/11: 1 falha(s), 1 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 18/11: 1 falha(s), 1 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*assinaturas* · conta existe (`assinaturas/invalid/account_id`) · valor 12.0 · _nova_"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 18/11: 1 falha(s), 1 nova(s)\n\nassinaturas · conta existe (assinaturas/invalid/account_id) · valor 12.0 · nova"
+}

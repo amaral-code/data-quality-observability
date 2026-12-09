@@ -1,0 +1,41 @@
+{
+  "dia": "2026-11-07",
+  "titulo": "Qualidade de dados 07/11: 2 falha(s), 0 nova(s)",
+  "itens": [
+    {
+      "tabela": "oportunidades",
+      "checagem": "oportunidades/row_count",
+      "o_que": "não encolhe e cresce até 1% sobre ontem",
+      "valor": 922.0,
+      "situacao": "continua"
+    },
+    {
+      "tabela": "assinaturas",
+      "checagem": "assinaturas/invalid/opportunity_id",
+      "o_que": "oportunidade existe",
+      "valor": 584.0,
+      "situacao": "continua"
+    }
+  ],
+  "nao_avaliadas": 0,
+  "slack": {
+    "text": "Qualidade de dados 07/11: 2 falha(s), 0 nova(s)",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Qualidade de dados 07/11: 2 falha(s), 0 nova(s)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*oportunidades* · não encolhe e cresce até 1% sobre ontem (`oportunidades/row_count`) · valor 922.0 · _continua_\n*assinaturas* · oportunidade existe (`assinaturas/invalid/opportunity_id`) · valor 584.0 · _continua_"
+        }
+      }
+    ]
+  },
+  "email": "Qualidade de dados 07/11: 2 falha(s), 0 nova(s)\n\noportunidades · não encolhe e cresce até 1% sobre ontem (oportunidades/row_count) · valor 922.0 · continua\nassinaturas · oportunidade existe (assinaturas/invalid/opportunity_id) · valor 584.0 · continua"
+}

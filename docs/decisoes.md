@@ -79,3 +79,21 @@ Uma DAG do Airflow roda depois da carga do projeto 08 (`verificar → avisar →
 2. Nenhum alarme falso nos dias limpos.
 3. Na cópia suja do gerador, as 83 duplicadas e os campos em branco das colunas do contrato são achados.
 4. Os dois incidentes fora do alcance são registrados como não pegos, com o motivo.
+
+## Desvios
+
+- **Endereço dos datasets com um prefixo só** (`novatech/main/contas`). Com dois prefixos (`lago/main`), o Soda 4.34 procurava o schema `lago`, e a checagem de schema ficava "não avaliada" sem dar erro.
+- **Limite de volume escrito numa cópia do contrato.** O Soda não aceita variável em limite numérico. O contrato traz `${var.LINHAS_MIN}` e `${var.LINHAS_MAX}`, e o verificador troca pelos números do dia antes de rodar.
+- **O volume compara com a última contagem aprovada, não com a de ontem.** Com a de ontem, o dia seguinte a uma carga pela metade dobraria e daria alarme falso.
+- **Duplicidade de contas pelo lead de origem.** As 83 cópias do gerador têm chave nova: pela chave, o contrato acha 0. Foi a checagem do `source_lead_id` que achou as 83.
+- **Cidade em branco: 68 achadas para 66 registradas.** As 2 a mais são cópias de contas que já estavam sem cidade; o gerador registra só a original.
+- **Contrato que não roda vira falha.** Com a coluna renomeada, 14 checagens de oportunidades ficaram sem avaliação. O histórico grava uma linha "erro", e o aviso diz quantas não foram avaliadas.
+- **Um bug meu, achado pelo critério 3.** O valor de cada checagem era lido pela primeira métrica do diagnóstico. Como o diagnóstico de duplicados também traz `missing_count`, as duplicadas saíam 0. Agora a métrica é escolhida pelo tipo da checagem.
+- **13 incidentes, não 12:** a carga pela metade dura 2 dias, para testar o "continua" do aviso.
+
+## Resultado contra os critérios
+
+1. Atendido: 11 de 11 incidentes no alcance pegos no próprio dia.
+2. Atendido: 0 alarme falso em 17 dias limpos.
+3. Atendido: 83 de 83 duplicadas e 66 de 66 cidades em branco (mais 2 cópias).
+4. Atendido: os 2 incidentes fora do alcance passaram sem alarme, com o motivo registrado.

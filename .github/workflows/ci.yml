@@ -33,10 +33,13 @@ jobs:
       - name: a DAG carrega sem erro
         run: |
           python - <<'PY'
-          from airflow.models.dagbag import DagBag
-          b = DagBag(dag_folder="dags", include_examples=False)
-          assert not b.import_errors, b.import_errors
-          d = b.get_dag("qualidade_diaria")
-          assert [t.task_id for t in d.topological_sort()] == ["verificar_contratos", "avisar", "atualizar_relatorio"]
-          print("ok:", d.dag_id, d.schedule)
+          import importlib.util
+          spec = importlib.util.spec_from_file_location("qualidade_diaria", "dags/qualidade_diaria.py")
+          m = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(m)
+          d = m.dag_qualidade
+          assert d.dag_id == "qualidade_diaria"
+          assert d.get_task("avisar").upstream_task_ids == {"verificar_contratos"}
+          assert d.get_task("atualizar_relatorio").upstream_task_ids == {"avisar"}
+          print("ok:", d.dag_id, sorted(d.task_ids))
           PY

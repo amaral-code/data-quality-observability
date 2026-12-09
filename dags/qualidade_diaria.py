@@ -34,4 +34,4 @@ def qualidade_diaria():
     atualizar_relatorio(avisar(verificar_contratos()))
 
 
-qualidade_diaria()
+dag_qualidade = qualidade_diaria()

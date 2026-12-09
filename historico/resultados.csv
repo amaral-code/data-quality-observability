@@ -1,0 +1,1322 @@
+dia,tabela,checagem,coluna,nome,resultado,valor
+2026-11-01,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-01,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-01,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-01,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-01,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-01,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-01,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-01,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-01,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-01,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-01,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-01,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-01,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1249.0
+2026-11-01,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-01,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-01,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-01,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-01,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-01,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-01,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-01,contas,invalid,state,No invalid values,passed,0.0
+2026-11-01,contas,missing,account_id,No missing values,passed,0.0
+2026-11-01,contas,missing,city,No missing values,passed,0.0
+2026-11-01,contas,missing,created_date,No missing values,passed,0.0
+2026-11-01,contas,missing,name,No missing values,passed,0.0
+2026-11-01,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-01,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-01,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1595.0
+2026-11-01,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-01,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-01,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-01,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-01,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-01,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-01,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-01,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-01,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-01,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-01,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-01,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-01,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-01,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-01,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1832.0
+2026-11-01,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-02,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-02,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-02,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-02,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-02,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-02,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-02,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-02,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-02,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-02,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-02,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-02,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-02,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1256.0
+2026-11-02,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-02,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-02,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-02,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-02,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-02,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-02,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-02,contas,invalid,state,No invalid values,passed,0.0
+2026-11-02,contas,missing,account_id,No missing values,passed,0.0
+2026-11-02,contas,missing,city,No missing values,passed,0.0
+2026-11-02,contas,missing,created_date,No missing values,passed,0.0
+2026-11-02,contas,missing,name,No missing values,passed,0.0
+2026-11-02,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-02,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-02,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1599.0
+2026-11-02,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-02,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-02,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-02,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-02,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-02,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-02,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-02,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-02,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-02,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-02,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-02,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-02,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-02,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-02,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1836.0
+2026-11-02,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-03,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-03,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-03,assinaturas,freshness,,carga com menos de 2 h,failed,25.0
+2026-11-03,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-03,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-03,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-03,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-03,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-03,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-03,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-03,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-03,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-03,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1256.0
+2026-11-03,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-03,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-03,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-03,contas,freshness,,carga com menos de 2 h,failed,25.0
+2026-11-03,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-03,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-03,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-03,contas,invalid,state,No invalid values,passed,0.0
+2026-11-03,contas,missing,account_id,No missing values,passed,0.0
+2026-11-03,contas,missing,city,No missing values,passed,0.0
+2026-11-03,contas,missing,created_date,No missing values,passed,0.0
+2026-11-03,contas,missing,name,No missing values,passed,0.0
+2026-11-03,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-03,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-03,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1599.0
+2026-11-03,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-03,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-03,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-03,oportunidades,freshness,,carga com menos de 2 h,failed,25.0
+2026-11-03,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-03,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-03,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-03,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-03,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-03,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-03,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-03,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-03,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-03,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-03,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1836.0
+2026-11-03,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-04,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-04,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-04,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-04,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-04,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-04,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-04,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-04,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-04,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-04,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-04,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-04,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-04,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1256.0
+2026-11-04,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-04,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-04,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-04,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-04,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-04,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-04,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-04,contas,invalid,state,No invalid values,passed,0.0
+2026-11-04,contas,missing,account_id,No missing values,passed,0.0
+2026-11-04,contas,missing,city,No missing values,passed,0.0
+2026-11-04,contas,missing,created_date,No missing values,passed,0.0
+2026-11-04,contas,missing,name,No missing values,passed,0.0
+2026-11-04,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-04,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-04,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1601.0
+2026-11-04,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-04,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-04,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-04,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-04,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-04,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-04,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-04,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-04,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-04,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-04,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-04,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-04,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-04,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-04,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1838.0
+2026-11-04,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-05,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-05,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-05,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-05,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-05,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-05,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-05,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-05,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-05,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-05,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-05,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-05,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-05,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1257.0
+2026-11-05,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-05,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-05,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-05,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-05,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-05,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-05,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-05,contas,invalid,state,No invalid values,passed,0.0
+2026-11-05,contas,missing,account_id,No missing values,passed,0.0
+2026-11-05,contas,missing,city,No missing values,passed,0.0
+2026-11-05,contas,missing,created_date,No missing values,passed,0.0
+2026-11-05,contas,missing,name,No missing values,passed,0.0
+2026-11-05,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-05,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-05,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1604.0
+2026-11-05,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-05,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-05,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-05,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-05,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-05,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-05,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-05,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-05,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-05,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-05,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-05,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-05,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-05,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-05,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1841.0
+2026-11-05,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-06,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-06,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-06,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-06,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-06,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-06,assinaturas,invalid,opportunity_id,oportunidade existe,failed,582.0
+2026-11-06,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-06,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-06,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-06,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-06,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-06,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-06,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1257.0
+2026-11-06,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-06,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-06,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-06,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-06,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-06,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-06,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-06,contas,invalid,state,No invalid values,passed,0.0
+2026-11-06,contas,missing,account_id,No missing values,passed,0.0
+2026-11-06,contas,missing,city,No missing values,passed,0.0
+2026-11-06,contas,missing,created_date,No missing values,passed,0.0
+2026-11-06,contas,missing,name,No missing values,passed,0.0
+2026-11-06,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-06,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-06,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1606.0
+2026-11-06,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-06,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-06,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-06,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-06,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-06,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-06,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-06,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-06,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-06,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-06,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-06,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-06,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-06,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-06,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,failed,922.0
+2026-11-06,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-07,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-07,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-07,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-07,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-07,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-07,assinaturas,invalid,opportunity_id,oportunidade existe,failed,584.0
+2026-11-07,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-07,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-07,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-07,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-07,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-07,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-07,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1259.0
+2026-11-07,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-07,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-07,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-07,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-07,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-07,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-07,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-07,contas,invalid,state,No invalid values,passed,0.0
+2026-11-07,contas,missing,account_id,No missing values,passed,0.0
+2026-11-07,contas,missing,city,No missing values,passed,0.0
+2026-11-07,contas,missing,created_date,No missing values,passed,0.0
+2026-11-07,contas,missing,name,No missing values,passed,0.0
+2026-11-07,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-07,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-07,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1606.0
+2026-11-07,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-07,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-07,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-07,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-07,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-07,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-07,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-07,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-07,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-07,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-07,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-07,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-07,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-07,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-07,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,failed,922.0
+2026-11-07,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-08,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-08,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-08,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-08,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-08,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-08,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-08,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-08,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-08,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-08,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-08,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-08,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-08,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1261.0
+2026-11-08,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-08,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-08,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-08,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-08,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-08,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-08,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-08,contas,invalid,state,No invalid values,passed,0.0
+2026-11-08,contas,missing,account_id,No missing values,passed,0.0
+2026-11-08,contas,missing,city,No missing values,passed,0.0
+2026-11-08,contas,missing,created_date,No missing values,passed,0.0
+2026-11-08,contas,missing,name,No missing values,passed,0.0
+2026-11-08,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-08,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-08,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1609.0
+2026-11-08,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-08,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-08,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-08,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-08,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-08,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-08,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-08,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-08,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-08,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-08,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-08,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-08,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-08,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-08,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1848.0
+2026-11-08,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-09,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-09,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-09,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-09,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-09,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-09,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-09,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-09,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-09,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-09,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-09,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-09,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-09,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1261.0
+2026-11-09,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-09,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-09,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),failed,20.0
+2026-11-09,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-09,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-09,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-09,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-09,contas,invalid,state,No invalid values,passed,0.0
+2026-11-09,contas,missing,account_id,No missing values,passed,0.0
+2026-11-09,contas,missing,city,No missing values,passed,0.0
+2026-11-09,contas,missing,created_date,No missing values,passed,0.0
+2026-11-09,contas,missing,name,No missing values,passed,0.0
+2026-11-09,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-09,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-09,contas,row_count,,não encolhe e cresce até 1% sobre ontem,failed,1630.0
+2026-11-09,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-09,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-09,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-09,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-09,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-09,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-09,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-09,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-09,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-09,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-09,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-09,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-09,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-09,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-09,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1849.0
+2026-11-09,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-10,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-10,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-10,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-10,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-10,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-10,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-10,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-10,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-10,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-10,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-10,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-10,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-10,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1264.0
+2026-11-10,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-10,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-10,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-10,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-10,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-10,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-10,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-10,contas,invalid,state,No invalid values,passed,0.0
+2026-11-10,contas,missing,account_id,No missing values,passed,0.0
+2026-11-10,contas,missing,city,No missing values,passed,0.0
+2026-11-10,contas,missing,created_date,No missing values,passed,0.0
+2026-11-10,contas,missing,name,No missing values,passed,0.0
+2026-11-10,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-10,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-10,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1615.0
+2026-11-10,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-10,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-10,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-10,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-10,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-10,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-10,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-10,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-10,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-10,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-10,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-10,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-10,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-10,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-10,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1855.0
+2026-11-10,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-11,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-11,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-11,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-11,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-11,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-11,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-11,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-11,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-11,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-11,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-11,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-11,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-11,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1264.0
+2026-11-11,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-11,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-11,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-11,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-11,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-11,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-11,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-11,contas,invalid,state,No invalid values,passed,0.0
+2026-11-11,contas,missing,account_id,No missing values,passed,0.0
+2026-11-11,contas,missing,city,No missing values,passed,0.0
+2026-11-11,contas,missing,created_date,No missing values,passed,0.0
+2026-11-11,contas,missing,name,No missing values,passed,0.0
+2026-11-11,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-11,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-11,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1622.0
+2026-11-11,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-11,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-11,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-11,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-11,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-11,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-11,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-11,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-11,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-11,oportunidades,missing,amount,No missing values,failed,15.0
+2026-11-11,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-11,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-11,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-11,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-11,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1862.0
+2026-11-11,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-12,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-12,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-12,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-12,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-12,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-12,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-12,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-12,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-12,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-12,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-12,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-12,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-12,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1267.0
+2026-11-12,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-12,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-12,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-12,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-12,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-12,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-12,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-12,contas,invalid,state,No invalid values,passed,0.0
+2026-11-12,contas,missing,account_id,No missing values,passed,0.0
+2026-11-12,contas,missing,city,No missing values,passed,0.0
+2026-11-12,contas,missing,created_date,No missing values,passed,0.0
+2026-11-12,contas,missing,name,No missing values,passed,0.0
+2026-11-12,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-12,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-12,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1623.0
+2026-11-12,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-12,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-12,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-12,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-12,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-12,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-12,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-12,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-12,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-12,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-12,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-12,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-12,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-12,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-12,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1863.0
+2026-11-12,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-13,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-13,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-13,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-13,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-13,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,failed,21.0
+2026-11-13,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-13,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-13,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-13,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-13,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-13,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-13,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-13,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1268.0
+2026-11-13,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-13,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-13,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-13,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-13,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-13,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-13,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-13,contas,invalid,state,No invalid values,passed,0.0
+2026-11-13,contas,missing,account_id,No missing values,passed,0.0
+2026-11-13,contas,missing,city,No missing values,passed,0.0
+2026-11-13,contas,missing,created_date,No missing values,passed,0.0
+2026-11-13,contas,missing,name,No missing values,passed,0.0
+2026-11-13,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-13,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-13,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1625.0
+2026-11-13,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-13,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-13,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-13,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-13,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-13,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-13,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-13,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-13,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-13,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-13,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-13,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-13,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-13,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-13,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1865.0
+2026-11-13,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-14,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-14,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-14,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-14,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-14,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-14,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-14,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-14,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-14,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-14,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-14,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-14,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-14,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1268.0
+2026-11-14,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-14,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-14,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-14,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-14,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-14,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-14,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-14,contas,invalid,state,No invalid values,passed,0.0
+2026-11-14,contas,missing,account_id,No missing values,passed,0.0
+2026-11-14,contas,missing,city,No missing values,passed,0.0
+2026-11-14,contas,missing,created_date,No missing values,passed,0.0
+2026-11-14,contas,missing,name,No missing values,passed,0.0
+2026-11-14,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-14,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-14,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1627.0
+2026-11-14,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-14,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-14,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-14,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-14,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-14,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-14,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-14,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-14,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-14,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-14,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-14,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-14,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-14,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-14,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1867.0
+2026-11-14,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-15,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-15,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-15,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-15,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-15,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-15,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-15,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-15,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-15,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-15,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-15,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-15,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-15,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1268.0
+2026-11-15,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-15,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-15,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-15,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-15,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-15,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-15,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-15,contas,invalid,state,No invalid values,passed,0.0
+2026-11-15,contas,missing,account_id,No missing values,passed,0.0
+2026-11-15,contas,missing,city,No missing values,passed,0.0
+2026-11-15,contas,missing,created_date,No missing values,passed,0.0
+2026-11-15,contas,missing,name,No missing values,passed,0.0
+2026-11-15,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-15,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-15,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1628.0
+2026-11-15,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-15,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-15,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-15,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-15,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-15,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-15,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-15,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-15,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-15,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-15,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-15,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-15,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-15,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-15,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1868.0
+2026-11-15,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-16,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-16,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-16,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-16,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-16,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-16,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-16,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-16,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-16,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-16,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-16,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-16,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-16,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1270.0
+2026-11-16,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-16,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-16,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-16,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-16,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-16,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-16,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-16,contas,invalid,state,No invalid values,passed,0.0
+2026-11-16,contas,missing,account_id,No missing values,passed,0.0
+2026-11-16,contas,missing,city,No missing values,passed,0.0
+2026-11-16,contas,missing,created_date,No missing values,passed,0.0
+2026-11-16,contas,missing,name,No missing values,passed,0.0
+2026-11-16,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-16,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-16,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1630.0
+2026-11-16,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-16,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-16,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-16,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-16,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-16,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-16,oportunidades,invalid,stage,No invalid values,failed,5.0
+2026-11-16,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-16,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-16,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-16,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-16,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-16,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-16,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-16,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1870.0
+2026-11-16,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-17,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-17,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-17,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-17,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-17,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-17,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-17,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-17,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-17,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-17,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-17,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-17,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-17,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1270.0
+2026-11-17,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-17,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-17,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-17,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-17,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-17,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-17,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-17,contas,invalid,state,No invalid values,passed,0.0
+2026-11-17,contas,missing,account_id,No missing values,passed,0.0
+2026-11-17,contas,missing,city,No missing values,passed,0.0
+2026-11-17,contas,missing,created_date,No missing values,passed,0.0
+2026-11-17,contas,missing,name,No missing values,passed,0.0
+2026-11-17,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-17,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-17,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1632.0
+2026-11-17,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-17,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-17,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-17,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-17,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-17,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-17,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-17,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-17,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-17,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-17,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-17,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-17,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-17,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-17,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1872.0
+2026-11-17,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-18,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-18,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-18,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-18,assinaturas,invalid,account_id,conta existe,failed,12.0
+2026-11-18,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-18,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-18,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-18,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-18,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-18,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-18,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-18,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-18,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1270.0
+2026-11-18,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-18,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-18,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-18,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-18,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-18,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-18,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-18,contas,invalid,state,No invalid values,passed,0.0
+2026-11-18,contas,missing,account_id,No missing values,passed,0.0
+2026-11-18,contas,missing,city,No missing values,passed,0.0
+2026-11-18,contas,missing,created_date,No missing values,passed,0.0
+2026-11-18,contas,missing,name,No missing values,passed,0.0
+2026-11-18,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-18,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-18,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1633.0
+2026-11-18,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-18,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-18,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-18,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-18,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-18,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-18,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-18,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-18,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-18,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-18,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-18,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-18,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-18,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-18,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1873.0
+2026-11-18,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-19,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-19,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-19,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-19,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-19,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-19,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-19,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-19,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-19,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-19,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-19,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-19,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-19,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1270.0
+2026-11-19,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-19,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-19,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-19,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-19,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-19,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-19,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-19,contas,invalid,state,No invalid values,passed,0.0
+2026-11-19,contas,missing,account_id,No missing values,passed,0.0
+2026-11-19,contas,missing,city,No missing values,passed,0.0
+2026-11-19,contas,missing,created_date,No missing values,passed,0.0
+2026-11-19,contas,missing,name,No missing values,passed,0.0
+2026-11-19,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-19,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-19,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1633.0
+2026-11-19,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-19,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-19,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-19,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-19,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-19,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-19,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-19,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-19,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-19,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-19,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-19,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-19,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-19,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-19,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1873.0
+2026-11-19,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-20,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-20,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-20,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-20,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-20,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-20,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-20,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-20,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-20,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-20,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-20,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-20,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-20,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1270.0
+2026-11-20,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-20,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-20,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-20,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-20,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-20,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-20,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-20,contas,invalid,state,No invalid values,passed,0.0
+2026-11-20,contas,missing,account_id,No missing values,passed,0.0
+2026-11-20,contas,missing,city,No missing values,passed,0.0
+2026-11-20,contas,missing,created_date,No missing values,passed,0.0
+2026-11-20,contas,missing,name,No missing values,passed,0.0
+2026-11-20,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-20,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-20,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1636.0
+2026-11-20,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-20,oportunidades,contrato,,contrato rodou sem erro,erro,
+2026-11-20,oportunidades,duplicate,opportunity_id,No duplicate values,not_evaluated,
+2026-11-20,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",not_evaluated,
+2026-11-20,oportunidades,freshness,,carga com menos de 2 h,not_evaluated,
+2026-11-20,oportunidades,invalid,account_id,conta existe,not_evaluated,
+2026-11-20,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,not_evaluated,
+2026-11-20,oportunidades,invalid,stage,No invalid values,not_evaluated,
+2026-11-20,oportunidades,invalid,type,No invalid values,not_evaluated,
+2026-11-20,oportunidades,missing,account_id,No missing values,not_evaluated,
+2026-11-20,oportunidades,missing,amount,No missing values,not_evaluated,
+2026-11-20,oportunidades,missing,created_date,No missing values,not_evaluated,
+2026-11-20,oportunidades,missing,opportunity_id,No missing values,not_evaluated,
+2026-11-20,oportunidades,missing,rep_id,No missing values,not_evaluated,
+2026-11-20,oportunidades,missing,stage,No missing values,not_evaluated,
+2026-11-20,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,not_evaluated,
+2026-11-20,oportunidades,schema,,Schema matches expected structure,failed,2.0
+2026-11-21,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-21,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-21,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-21,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-21,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-21,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-21,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-21,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-21,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-21,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-21,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-21,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-21,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1270.0
+2026-11-21,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-21,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-21,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-21,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-21,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-21,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-21,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-21,contas,invalid,state,No invalid values,passed,0.0
+2026-11-21,contas,missing,account_id,No missing values,passed,0.0
+2026-11-21,contas,missing,city,No missing values,passed,0.0
+2026-11-21,contas,missing,created_date,No missing values,passed,0.0
+2026-11-21,contas,missing,name,No missing values,passed,0.0
+2026-11-21,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-21,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-21,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1640.0
+2026-11-21,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-21,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-21,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-21,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-21,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-21,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-21,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-21,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-21,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-21,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-21,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-21,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-21,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-21,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-21,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1880.0
+2026-11-21,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-22,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-22,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-22,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-22,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-22,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-22,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-22,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-22,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-22,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-22,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-22,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-22,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-22,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1276.0
+2026-11-22,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-22,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-22,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-22,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-22,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-22,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-22,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-22,contas,invalid,state,No invalid values,passed,0.0
+2026-11-22,contas,missing,account_id,No missing values,passed,0.0
+2026-11-22,contas,missing,city,No missing values,passed,0.0
+2026-11-22,contas,missing,created_date,No missing values,passed,0.0
+2026-11-22,contas,missing,name,No missing values,passed,0.0
+2026-11-22,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-22,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-22,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1640.0
+2026-11-22,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-22,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-22,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-22,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-22,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-22,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-22,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-22,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-22,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-22,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-22,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-22,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-22,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-22,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-22,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1880.0
+2026-11-22,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-23,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-23,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-23,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-23,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-23,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-23,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-23,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-23,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-23,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-23,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-23,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-23,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-23,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1278.0
+2026-11-23,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-23,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-23,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-23,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-23,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-23,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-23,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-23,contas,invalid,state,No invalid values,passed,0.0
+2026-11-23,contas,missing,account_id,No missing values,passed,0.0
+2026-11-23,contas,missing,city,No missing values,failed,30.0
+2026-11-23,contas,missing,created_date,No missing values,passed,0.0
+2026-11-23,contas,missing,name,No missing values,passed,0.0
+2026-11-23,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-23,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-23,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1642.0
+2026-11-23,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-23,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-23,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-23,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-23,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-23,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-23,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-23,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-23,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-23,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-23,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-23,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-23,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-23,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-23,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1882.0
+2026-11-23,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-24,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-24,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-24,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-24,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-24,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-24,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-24,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-24,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-24,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-24,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-24,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-24,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-24,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1281.0
+2026-11-24,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-24,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-24,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-24,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-24,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-24,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-24,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-24,contas,invalid,state,No invalid values,passed,0.0
+2026-11-24,contas,missing,account_id,No missing values,passed,0.0
+2026-11-24,contas,missing,city,No missing values,passed,0.0
+2026-11-24,contas,missing,created_date,No missing values,passed,0.0
+2026-11-24,contas,missing,name,No missing values,passed,0.0
+2026-11-24,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-24,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-24,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1644.0
+2026-11-24,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-24,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-24,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-24,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-24,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-24,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-24,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-24,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-24,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-24,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-24,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-24,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-24,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-24,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-24,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1885.0
+2026-11-24,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-25,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-25,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",failed,10.0
+2026-11-25,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-25,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-25,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-25,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-25,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-25,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-25,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-25,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-25,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-25,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-25,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1281.0
+2026-11-25,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-25,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-25,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-25,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-25,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-25,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-25,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-25,contas,invalid,state,No invalid values,passed,0.0
+2026-11-25,contas,missing,account_id,No missing values,passed,0.0
+2026-11-25,contas,missing,city,No missing values,passed,0.0
+2026-11-25,contas,missing,created_date,No missing values,passed,0.0
+2026-11-25,contas,missing,name,No missing values,passed,0.0
+2026-11-25,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-25,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-25,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1646.0
+2026-11-25,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-25,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-25,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-25,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-25,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-25,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-25,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-25,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-25,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-25,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-25,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-25,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-25,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-25,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-25,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1887.0
+2026-11-25,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-26,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-26,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-26,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-26,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-26,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-26,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-26,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-26,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-26,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-26,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-26,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-26,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-26,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1284.0
+2026-11-26,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-26,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-26,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-26,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-26,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-26,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-26,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-26,contas,invalid,state,No invalid values,passed,0.0
+2026-11-26,contas,missing,account_id,No missing values,passed,0.0
+2026-11-26,contas,missing,city,No missing values,passed,0.0
+2026-11-26,contas,missing,created_date,No missing values,passed,0.0
+2026-11-26,contas,missing,name,No missing values,passed,0.0
+2026-11-26,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-26,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-26,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1648.0
+2026-11-26,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-26,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-26,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-26,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-26,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-26,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-26,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-26,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-26,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-26,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-26,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-26,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-26,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-26,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-26,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1889.0
+2026-11-26,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-27,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-27,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-27,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-27,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-27,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-27,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-27,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-27,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-27,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-27,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-27,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-27,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-27,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1287.0
+2026-11-27,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-27,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-27,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-27,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-27,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-27,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-27,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-27,contas,invalid,state,No invalid values,passed,0.0
+2026-11-27,contas,missing,account_id,No missing values,passed,0.0
+2026-11-27,contas,missing,city,No missing values,passed,0.0
+2026-11-27,contas,missing,created_date,No missing values,passed,0.0
+2026-11-27,contas,missing,name,No missing values,passed,0.0
+2026-11-27,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-27,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-27,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1649.0
+2026-11-27,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-27,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-27,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-27,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-27,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-27,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-27,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-27,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-27,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-27,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-27,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-27,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-27,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-27,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-27,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1890.0
+2026-11-27,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-28,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-28,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-28,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-28,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-28,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-28,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-28,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-28,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-28,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-28,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-28,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-28,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-28,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1287.0
+2026-11-28,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-28,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-28,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-28,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-28,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-28,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-28,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-28,contas,invalid,state,No invalid values,passed,0.0
+2026-11-28,contas,missing,account_id,No missing values,passed,0.0
+2026-11-28,contas,missing,city,No missing values,passed,0.0
+2026-11-28,contas,missing,created_date,No missing values,passed,0.0
+2026-11-28,contas,missing,name,No missing values,passed,0.0
+2026-11-28,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-28,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-28,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1651.0
+2026-11-28,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-28,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-28,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-28,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-28,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-28,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-28,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-28,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-28,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-28,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-28,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-28,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-28,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-28,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-28,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1892.0
+2026-11-28,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-29,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-29,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-29,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-29,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-29,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-29,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-29,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-29,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-29,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-29,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-29,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-29,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-29,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1287.0
+2026-11-29,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-29,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-29,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-29,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-29,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-29,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-29,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-29,contas,invalid,state,No invalid values,passed,0.0
+2026-11-29,contas,missing,account_id,No missing values,passed,0.0
+2026-11-29,contas,missing,city,No missing values,passed,0.0
+2026-11-29,contas,missing,created_date,No missing values,passed,0.0
+2026-11-29,contas,missing,name,No missing values,passed,0.0
+2026-11-29,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-29,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-29,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1651.0
+2026-11-29,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-29,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-29,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-29,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-29,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-29,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-29,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-29,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-29,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-29,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-29,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-29,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-29,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-29,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-29,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1892.0
+2026-11-29,oportunidades,schema,,Schema matches expected structure,passed,0.0
+2026-11-30,assinaturas,duplicate,subscription_id,No duplicate values,passed,0.0
+2026-11-30,assinaturas,failed_rows,,"cancelada tem fim, e o fim não vem antes do início",passed,0.0
+2026-11-30,assinaturas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-30,assinaturas,invalid,account_id,conta existe,passed,0.0
+2026-11-30,assinaturas,invalid,mrr,MRR entre R$ 1 e R$ 10 mil,passed,0.0
+2026-11-30,assinaturas,invalid,opportunity_id,oportunidade existe,passed,0.0
+2026-11-30,assinaturas,invalid,status,No invalid values,passed,0.0
+2026-11-30,assinaturas,missing,account_id,No missing values,passed,0.0
+2026-11-30,assinaturas,missing,mrr,No missing values,passed,0.0
+2026-11-30,assinaturas,missing,product_id,No missing values,passed,0.0
+2026-11-30,assinaturas,missing,start_date,No missing values,passed,0.0
+2026-11-30,assinaturas,missing,subscription_id,No missing values,passed,0.0
+2026-11-30,assinaturas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1289.0
+2026-11-30,assinaturas,schema,,Schema matches expected structure,passed,0.0
+2026-11-30,contas,duplicate,account_id,No duplicate values,passed,0.0
+2026-11-30,contas,duplicate,source_lead_id,uma conta por lead (pega a mesma empresa com outra chave),passed,0.0
+2026-11-30,contas,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-30,contas,invalid,company_size,No invalid values,passed,0.0
+2026-11-30,contas,invalid,employees,No invalid values,passed,0.0
+2026-11-30,contas,invalid,industry,No invalid values,passed,0.0
+2026-11-30,contas,invalid,state,No invalid values,passed,0.0
+2026-11-30,contas,missing,account_id,No missing values,passed,0.0
+2026-11-30,contas,missing,city,No missing values,passed,0.0
+2026-11-30,contas,missing,created_date,No missing values,passed,0.0
+2026-11-30,contas,missing,name,No missing values,passed,0.0
+2026-11-30,contas,missing,owner_rep_id,No missing values,passed,0.0
+2026-11-30,contas,missing,source_lead_id,No missing values,passed,0.0
+2026-11-30,contas,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1653.0
+2026-11-30,contas,schema,,Schema matches expected structure,passed,0.0
+2026-11-30,oportunidades,duplicate,opportunity_id,No duplicate values,passed,0.0
+2026-11-30,oportunidades,failed_rows,,"fechada tem data de fechamento, e ela não vem antes da criação",passed,0.0
+2026-11-30,oportunidades,freshness,,carga com menos de 2 h,passed,1.0
+2026-11-30,oportunidades,invalid,account_id,conta existe,passed,0.0
+2026-11-30,oportunidades,invalid,amount,valor entre R$ 1 e R$ 500 mil,passed,0.0
+2026-11-30,oportunidades,invalid,stage,No invalid values,passed,0.0
+2026-11-30,oportunidades,invalid,type,No invalid values,passed,0.0
+2026-11-30,oportunidades,missing,account_id,No missing values,passed,0.0
+2026-11-30,oportunidades,missing,amount,No missing values,passed,0.0
+2026-11-30,oportunidades,missing,created_date,No missing values,passed,0.0
+2026-11-30,oportunidades,missing,opportunity_id,No missing values,passed,0.0
+2026-11-30,oportunidades,missing,rep_id,No missing values,passed,0.0
+2026-11-30,oportunidades,missing,stage,No missing values,passed,0.0
+2026-11-30,oportunidades,row_count,,não encolhe e cresce até 1% sobre ontem,passed,1894.0
+2026-11-30,oportunidades,schema,,Schema matches expected structure,passed,0.0

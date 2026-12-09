@@ -1,0 +1,21 @@
+{
+  "checagens": 1321,
+  "dias": 30,
+  "avisos": 11,
+  "no_alcance": 11,
+  "pegos": 11,
+  "alarmes_falsos": 0,
+  "gerador": {
+    "linhas": 1736,
+    "duplicadas_registradas": 83,
+    "duplicadas_achadas": 83,
+    "duplicadas_pela_chave": 0,
+    "sem_cidade_registradas": 66,
+    "sem_cidade_achadas": 68,
+    "sem_cidade_em_copias": 2,
+    "fora_do_contrato": [
+      "casing",
+      "whitespace"
+    ]
+  }
+}

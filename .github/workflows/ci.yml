@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: ruff check .
+      - run: pytest -q
+      # os 30 dias de novo: histórico, avisos e relatório têm de sair iguais aos do repositório
+      - run: python -m dq simular
+      - run: git diff --exit-code historico alertas relatorio/qualidade.md relatorio/resumo.json
+
+  dag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "apache-airflow>=3.1,<4" -r requirements.txt
+      - name: a DAG carrega sem erro
+        run: |
+          python - <<'PY'
+          from airflow.models.dagbag import DagBag
+          b = DagBag(dag_folder="dags", include_examples=False)
+          assert not b.import_errors, b.import_errors
+          d = b.get_dag("qualidade_diaria")
+          assert [t.task_id for t in d.topological_sort()] == ["verificar_contratos", "avisar", "atualizar_relatorio"]
+          print("ok:", d.dag_id, d.schedule)
+          PY

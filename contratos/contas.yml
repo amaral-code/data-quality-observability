@@ -1,0 +1,71 @@
+# Dono: Vendas. Prazo: carga diária até 5h, checada às 6h.
+dataset: novatech/main/contas
+variables:
+  AGORA:
+    default: "2026-12-01 06:00:00"
+columns:
+  - name: account_id
+    data_type: varchar
+    checks:
+      - missing:
+      - duplicate:
+  - name: source_lead_id
+    data_type: varchar
+    checks:
+      - missing:
+      - duplicate:
+          name: uma conta por lead (pega a mesma empresa com outra chave)
+  - name: name
+    data_type: varchar
+    checks:
+      - missing:
+  - name: industry
+    data_type: varchar
+    checks:
+      - invalid:
+          valid_values: [Tecnologia, Serviços Financeiros, Varejo, Saúde, Agronegócio, Logística, Indústria, Educação]
+  - name: company_size
+    data_type: varchar
+    checks:
+      - invalid:
+          valid_values: [1-10, 11-50, 51-200, 201-1000, 1000+]
+  - name: employees
+    data_type: bigint
+    checks:
+      - invalid:
+          valid_min: 1
+  - name: city
+    data_type: varchar
+    checks:
+      - missing:
+  - name: state
+    data_type: varchar
+    checks:
+      - invalid:
+          valid_values: [AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO]
+  - name: owner_rep_id
+    data_type: varchar
+    checks:
+      - missing:
+  - name: created_date
+    data_type: date
+    checks:
+      - missing:
+  - name: _carregado_em
+    data_type: timestamp
+checks:
+  - schema:
+  # a contagem de ontem vem do histórico e entra no lugar das variáveis (dq/verificar.py)
+  - row_count:
+      name: não encolhe e cresce até 1% sobre ontem
+      threshold:
+        must_be_between:
+          greater_than_or_equal: ${var.LINHAS_MIN}
+          less_than_or_equal: ${var.LINHAS_MAX}
+  - freshness:
+      name: carga com menos de 2 h
+      column: _carregado_em
+      now_variable: AGORA
+      threshold:
+        unit: hour
+        must_be_less_than: 2

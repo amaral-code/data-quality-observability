@@ -1,0 +1,72 @@
+# Dono: Financeiro. Prazo: carga diária até 5h, checada às 6h.
+dataset: novatech/main/assinaturas
+variables:
+  AGORA:
+    default: "2026-12-01 06:00:00"
+columns:
+  - name: subscription_id
+    data_type: varchar
+    checks:
+      - missing:
+      - duplicate:
+  - name: account_id
+    data_type: varchar
+    checks:
+      - missing:
+      - invalid:
+          name: conta existe
+          valid_reference_data:
+            dataset: novatech/main/contas
+            column: account_id
+  - name: product_id
+    data_type: varchar
+    checks:
+      - missing:
+  - name: opportunity_id
+    data_type: varchar
+    checks:
+      - invalid:
+          name: oportunidade existe
+          valid_reference_data:
+            dataset: novatech/main/oportunidades
+            column: opportunity_id
+  - name: start_date
+    data_type: date
+    checks:
+      - missing:
+  - name: end_date
+    data_type: date
+  - name: mrr
+    data_type: double
+    checks:
+      - missing:
+      - invalid:
+          name: MRR entre R$ 1 e R$ 10 mil
+          valid_min: 1
+          valid_max: 10000
+  - name: status
+    data_type: varchar
+    checks:
+      - invalid:
+          valid_values: [ativa, cancelada]
+  - name: _carregado_em
+    data_type: timestamp
+checks:
+  - schema:
+  # a contagem de ontem vem do histórico e entra no lugar das variáveis (dq/verificar.py)
+  - row_count:
+      name: não encolhe e cresce até 1% sobre ontem
+      threshold:
+        must_be_between:
+          greater_than_or_equal: ${var.LINHAS_MIN}
+          less_than_or_equal: ${var.LINHAS_MAX}
+  - freshness:
+      name: carga com menos de 2 h
+      column: _carregado_em
+      now_variable: AGORA
+      threshold:
+        unit: hour
+        must_be_less_than: 2
+  - failed_rows:
+      name: cancelada tem fim, e o fim não vem antes do início
+      expression: (status = 'cancelada' AND end_date IS NULL) OR end_date < start_date

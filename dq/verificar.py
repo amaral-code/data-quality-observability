@@ -25,13 +25,14 @@ def gravar(tabelas: dict[str, pd.DataFrame], pasta: Path) -> Path:
     return pasta / "fonte.yml"
 
 
+METRICA = {"missing": "missing_count", "duplicate": "duplicate_count", "invalid": "invalid_count",
+           "failed_rows": "failed_rows_count", "freshness": "freshness_in_hours", "schema": "schema_events_count"}
+
+
 def _valor(resultado) -> float | None:
+    """A métrica da própria checagem: o diagnóstico de duplicados também traz missing_count."""
     v = resultado.diagnostic_metric_values or {}
-    for chave in ("missing_count", "duplicate_count", "invalid_count", "failed_rows_count", "freshness_in_hours",
-                  "schema_events_count"):
-        if chave in v:
-            return v[chave]
-    return resultado.threshold_value
+    return v.get(METRICA.get(resultado.check.type, ""), resultado.threshold_value)
 
 
 def _com_limites(pasta: Path, tabela: str, variaveis: dict[str, dict[str, str]]) -> Path:
@@ -51,7 +52,9 @@ def verificar(fonte: Path, variaveis: dict[str, dict[str, str]], contratos: list
         r = verify_contract_locally(data_source_file_path=str(fonte), contract_file_path=str(_com_limites(fonte.parent, tabela, variaveis)),
                                     variables={k: v for k, v in variaveis.get(tabela, {}).items() if not k.startswith("LINHAS_")})
         if r.has_errors:
-            raise RuntimeError(f"contrato {tabela}: {r.get_errors_str()}")
+            # contrato que nem roda (coluna sumiu, tabela não existe) também é falha, e tem de avisar
+            linhas.append({"tabela": tabela, "checagem": "contrato", "coluna": "", "nome": "contrato rodou sem erro",
+                           "resultado": "erro", "valor": None, "detalhe": r.get_errors_str()[:300]})
         for cr in r.contract_verification_results:
             for k in cr.check_results:
                 linhas.append({"tabela": tabela, "checagem": k.check.type, "coluna": k.check.column_name or "",

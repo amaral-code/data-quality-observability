@@ -1,0 +1,8 @@
+novatech @ git+https://github.com/amaral-code/novatech-data-generator@v1.1.1
+soda-duckdb==4.34.0
+duckdb==1.5.6
+pandas
+pyarrow
+matplotlib
+pytest==8.4.2
+ruff==0.17.6

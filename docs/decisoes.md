@@ -73,6 +73,18 @@ O gerador (projeto 01) suja a cópia bruta de contas e registra o que sujou em `
 
 Uma DAG do Airflow roda depois da carga do projeto 08 (`verificar → avisar → relatório`) e chama as mesmas funções da linha de comando.
 
+## Alternativas consideradas
+
+Acrescentado na revisão de 10/12/2026. As escolhas não mudaram; o que faltava era o registro do que foi descartado e do custo de cada escolha.
+
+| Decisão | Escolhida | Descartada | Por quê | Custo da escolha |
+| --- | --- | --- | --- | --- |
+| Ferramenta | Soda Core 4, contratos YAML | Great Expectations; só testes dbt | GE pede mais código por checagem; os testes dbt do projeto 07 rodam dentro da transformação, e o contrato precisa olhar a carga antes dela | o Soda não aceita variável em limite numérico (desvio 2): o verificador reescreve o contrato a cada dia |
+| Volume | limite fixo de 1% ao dia sobre a última contagem aprovada | detecção de anomalia (desvio-padrão móvel); limite por dia da semana | com 30 dias de histórico, um desvio-padrão móvel não tem dado para estimar; o limite fixo é explicável a quem recebe o alerta | uma carga extra de até 1% passa sem alarme ([`relatorio/volume.csv`](../relatorio/volume.csv)) |
+| Duplicidade de contas | pelo lead de origem | só pela chave | a cópia do gerador ganha chave nova: pela chave, 0 de 83 | depende de o lead de origem vir preenchido |
+| Onde avisar | um aviso por dia, agrupado, com "continua" | um alerta por checagem | 14 checagens quebram juntas quando uma coluna é renomeada; 14 mensagens viram ruído | um problema novo no mesmo dia de um antigo chega na mesma mensagem |
+| Agenda | DAG do Airflow chamando a linha de comando | Soda Cloud agendado; cron | Airflow já orquestra a carga do projeto 08; Soda Cloud é pago | a DAG só foi testada carregando |
+
 ## Critérios de acerto
 
 1. Todo incidente que o contrato promete pegar é pego no próprio dia.
@@ -90,6 +102,8 @@ Uma DAG do Airflow roda depois da carga do projeto 08 (`verificar → avisar →
 - **Contrato que não roda vira falha.** Com a coluna renomeada, 14 checagens de oportunidades ficaram sem avaliação. O histórico grava uma linha "erro", e o aviso diz quantas não foram avaliadas.
 - **Um bug meu, achado pelo critério 3.** O valor de cada checagem era lido pela primeira métrica do diagnóstico. Como o diagnóstico de duplicados também traz `missing_count`, as duplicadas saíam 0. Agora a métrica é escolhida pelo tipo da checagem.
 - **13 incidentes, não 12:** a carga pela metade dura 2 dias, para testar o "continua" do aviso.
+
+- **O limite de volume medido depois (revisão de 10/12/2026).** Em novembro, a tabela que mais cresceu num dia cresceu 0,56% (assinaturas). Com o limite em 0,5%, 1 dos 30 dias daria alarme falso; com 0,25%, 4. Com 1%, nenhum. O preço é que uma carga extra de até 1% passa sem alarme no dia em que a tabela não cresce.
 
 ## Resultado contra os critérios
 

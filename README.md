@@ -64,6 +64,19 @@ Novembro de 2026 foi reproduzido dia a dia, com o estado de cada fim de dia, e 1
 
 Uma regra de "chave única" sozinha teria deixado passar as 83.
 
+### Por que o limite de volume é 1%
+
+[`dq/volume.py`](dq/volume.py) mede o crescimento natural das 3 tabelas em novembro e testa limites candidatos ([`relatorio/volume.csv`](relatorio/volume.csv)):
+
+| Limite ao dia | Dias limpos com alarme falso | Carga extra que passa sem alarme |
+| ---: | ---: | ---: |
+| 0,25% | 4 de 30 | até 0,25% |
+| 0,5% | 1 de 30 | até 0,5% |
+| **1%** | **0 de 30** | **até 1%** (cerca de 19 oportunidades) |
+| 2% | 0 de 30 | até 2% |
+
+O maior crescimento natural de um dia foi 0,56%. 1% é o menor limite sem alarme falso, e o preço dele está na última coluna.
+
 ## Como rodar
 
 ```bash
@@ -79,6 +92,9 @@ pytest -q
 - **Os incidentes foram escolhidos por quem escreveu os contratos.** Os 2 fora do alcance e a sujeira do gerador servem de contrapeso, mas não provam cobertura total.
 - **A DAG só é testada carregando** (CI com Airflow 3). Ela não rodou agendada.
 - **Nenhum aviso foi enviado de verdade:** não há webhook nem SMTP configurado.
+- **Uma carga extra pequena passa.** Até 1% de linhas a mais não dispara o volume. Linhas repetidas com chave igual são pegas pela checagem de duplicados; com chave nova, só pelo lead de origem, e só nas contas.
+
+O que fazer com cada alerta está no [runbook](docs/runbook.md).
 
 ---
 
@@ -101,4 +117,6 @@ Data contracts for the 3 tables behind NovaTech's revenue (opportunities, accoun
 - The 2 incidents planted to slip through did slip through (swapped MRR, yesterday's data with today's timestamp).
 - On the generator's own dirty copy, the contract found **83 of 83 duplicate accounts through the source lead, and 0 through the key**.
 
-**Limits.** The days are replayed, not lived; the incidents were chosen by the contracts' author; the DAG is only load-tested; no alert was actually sent.
+**Volume threshold.** November's largest natural daily growth was 0.56%. A 1% threshold is the lowest candidate with 0 false alarms in 30 days (0.5% gives 1, 0.25% gives 4); the cost is that an extra load of up to 1% gets through.
+
+**Limits.** The days are replayed, not lived; the incidents were chosen by the contracts' author; the DAG is only load-tested; no alert was actually sent. See the [runbook](docs/runbook.md).

@@ -59,3 +59,10 @@ def test_historico_registrado_bate_com_a_agenda():
     assert inc[inc["no_alcance"]]["pego"].all()
     assert not inc[~inc["no_alcance"]]["pego"].any()
     assert len(inc) == len(AGENDA)
+
+
+def test_limite_de_volume_de_1_porcento_nao_da_alarme_falso_em_novembro():
+    from dq.volume import tabela
+    t = tabela().set_index("limite_pct")
+    assert t.loc[1.0, "dias_com_alarme_falso"] == 0
+    assert t.loc[0.5, "dias_com_alarme_falso"] > 0  # 1% é o menor limite candidato sem alarme falso

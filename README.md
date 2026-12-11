@@ -1,10 +1,40 @@
-# data-quality-observability
+# Qualidade e observabilidade de dados · NovaTech
 
-[![CI](https://github.com/amaral-code/data-quality-observability/actions/workflows/ci.yml/badge.svg)](https://github.com/amaral-code/data-quality-observability/actions/workflows/ci.yml)
+[![CI](https://github.com/amaral-code/data-quality-observability/actions/workflows/ci.yml/badge.svg)](https://github.com/amaral-code/data-quality-observability/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/amaral-code/data-quality-observability)](https://github.com/amaral-code/data-quality-observability/releases)
 
-**PT** · [EN](#english)
+[English](README.en.md)
 
-Contratos de dados para as 3 tabelas que sustentam a receita da NovaTech (oportunidades, contas e assinaturas). As validações rodam todo dia, avisam no Slack ou por e-mail quando algo quebra e guardam um histórico de qualidade. Os dados são sintéticos, do [gerador](https://github.com/amaral-code/novatech-data-generator) (projeto 01).
+Contratos de dados para as 3 tabelas que sustentam a receita da NovaTech (oportunidades, contas e assinaturas). As validações rodam todo dia, avisam no Slack ou por e-mail quando algo quebra e guardam um histórico de qualidade. Os dados são sintéticos, do [gerador](https://github.com/amaral-code/novatech-data-generator) (projeto 01). É o projeto 24 da série.
+
+## Como explicar em 1 minuto
+
+1. **Problema:** o dbt (07) testa linha a linha e o Airflow (08) recusa tabela vazia, mas ninguém respondia se a carga de hoje chegou, veio inteira e está como combinado. O erro aparecia quando alguém estranhava o painel.
+2. **Decisão:** contratos de dados em YAML (Soda Core 4 sobre DuckDB, sem Soda Cloud), um por tabela e com dono; um aviso por dia, separando o que é novo do que continua. Alternativas e custo em [docs/decisoes.md](docs/decisoes.md).
+3. **Engenharia:** novembro de 2026 reproduzido dia a dia com 13 incidentes plantados; o limite de volume escolhido medindo o crescimento natural; a DAG carregada no CI com Airflow 3; o CI refaz os 30 dias e exige saída igual.
+4. **Prova:** 11 de 11 incidentes no alcance pegos no próprio dia; 0 alarmes falsos em 17 dias limpos; 83 de 83 contas duplicadas do gerador achadas pelo lead de origem.
+5. **O que deu errado:** a regra de chave única achou 0 das 83 duplicadas, porque a cópia ganha chave nova. E 2 incidentes plantados para escapar escaparam: MRR trocado entre assinaturas e carga velha com horário novo.
+
+## Onde ele entra
+
+```mermaid
+flowchart LR
+    G["01 gerador"] --> P08["08 Airflow<br/>carga às 5h"]
+    P08 --> T["oportunidades, contas,<br/>assinaturas"]
+    T --> P24["24 contratos Soda<br/>6h30"]
+    P07["07 dbt<br/>testes por linha"] -.-> T
+    P24 --> A["aviso Slack / e-mail"]
+    P24 --> H["histórico de 30 dias"]
+```
+
+## O que rodou e onde
+
+| Peça | Ferramenta | Onde roda | Por quê |
+| --- | --- | --- | --- |
+| Contratos | Soda Core 4, YAML | local e CI, sobre DuckDB | validação declarada, com dono, sem serviço pago |
+| Simulação de 30 dias | Python (`python -m dq simular`) | local e CI | o CI exige histórico, avisos e relatório iguais |
+| Agenda | Airflow 3 (DAG) | carregada no CI; não rodou agendada | depois da carga do projeto 08 |
+| Avisos | webhook do Slack ou SMTP | nenhum configurado: gravados em `alertas/` | sem credencial no repositório |
+| Relatório | Markdown e matplotlib | local e CI | grade de 30 dias por contrato |
 
 ## Problema
 
@@ -77,6 +107,15 @@ Uma regra de "chave única" sozinha teria deixado passar as 83.
 
 O maior crescimento natural de um dia foi 0,56%. 1% é o menor limite sem alarme falso, e o preço dele está na última coluna.
 
+## Falhas e achados
+
+| O que aconteceu | Como apareceu | O que mudou |
+| --- | --- | --- |
+| Chave única achou 0 de 83 contas duplicadas | sujeira registrada pelo gerador | checagem de uma conta por lead de origem: 83 de 83 |
+| 68 cidades em branco contra 66 registradas | sujeira do gerador | as 2 a mais são cópias de contas sem cidade; o número está certo |
+| Limite de volume de 0,5% daria 1 alarme falso em 30 dias | crescimento natural medido | limite de 1%, com o custo dito: carga extra de até 1% passa |
+| MRR trocado e carga velha com horário novo escapam | plantados para escapar | ficam nos limites; o MRR é conciliado no projeto 07 |
+
 ## Como rodar
 
 ```bash
@@ -86,6 +125,8 @@ python -m dq dia 2026-11-30     # um dia (o que a DAG chama)
 pytest -q
 ```
 
+O que fazer com cada alerta: [docs/runbook.md](docs/runbook.md).
+
 ## Limites
 
 - **Os dias são reproduzidos, não vividos.** Não há produção da NovaTech.
@@ -94,29 +135,14 @@ pytest -q
 - **Nenhum aviso foi enviado de verdade:** não há webhook nem SMTP configurado.
 - **Uma carga extra pequena passa.** Até 1% de linhas a mais não dispara o volume. Linhas repetidas com chave igual são pegas pela checagem de duplicados; com chave nova, só pelo lead de origem, e só nas contas.
 
-O que fazer com cada alerta está no [runbook](docs/runbook.md).
+## CI/CD
 
----
+| Workflow | Quando | O que faz |
+| --- | --- | --- |
+| CI | push e pull request | ruff, testes, os 30 dias refeitos e iguais, e a DAG carregada com Airflow 3 |
+| Release | tag `v*` | refaz tudo e publica os contratos, a DAG e o relatório |
+| Dependabot | todo mês | actions e pip |
 
-<a id="english"></a>
+## Licença
 
-## English
-
-Data contracts for the 3 tables behind NovaTech's revenue (opportunities, accounts, subscriptions). They run daily, alert on Slack or e-mail when something breaks, and keep a quality history.
-
-**Problem.** Project 07 (dbt) tests rows and project 08 (Airflow) rejects empty tables. Nobody checked whether today's load arrived, arrived complete, matched what was agreed, or how it compared to last week.
-
-**Solution.**
-- **3 Soda Core 4 contracts** with 44 checks (schema, volume, freshness, keys, references, allowed values and ranges) on DuckDB.
-- **Volume** never shrinks and grows at most 1% over the last approved count. **Freshness** requires the load to be under 2 hours old at the 6 a.m. check.
-- **One alert a day,** with failures that persist from yesterday marked "continua".
-- **An Airflow DAG** runs it after project 08's load.
-
-**Result.** November 2026 replayed day by day, with 13 planted incidents:
-- **11 of 11** in-scope incidents caught on the same day, and **0 false alarms** in 17 clean days.
-- The 2 incidents planted to slip through did slip through (swapped MRR, yesterday's data with today's timestamp).
-- On the generator's own dirty copy, the contract found **83 of 83 duplicate accounts through the source lead, and 0 through the key**.
-
-**Volume threshold.** November's largest natural daily growth was 0.56%. A 1% threshold is the lowest candidate with 0 false alarms in 30 days (0.5% gives 1, 0.25% gives 4); the cost is that an extra load of up to 1% gets through.
-
-**Limits.** The days are replayed, not lived; the incidents were chosen by the contracts' author; the DAG is only load-tested; no alert was actually sent. See the [runbook](docs/runbook.md).
+MIT

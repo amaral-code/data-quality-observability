@@ -1,0 +1,33 @@
+name: Release
+
+# CD: cada tag vX.Y.Z refaz os 30 dias, confere que saíram iguais e publica os contratos e o relatório.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: ruff check . && pytest -q
+      - run: python -m dq simular && git diff --exit-code historico alertas relatorio/qualidade.md relatorio/resumo.json
+      - run: zip -qr contratos.zip contratos dags dq
+      - name: Publicar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          arquivos="contratos.zip relatorio/qualidade.md relatorio/resumo.json relatorio/volume.csv relatorio/grade.png docs/decisoes.md docs/runbook.md"
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" $arquivos --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" $arquivos --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          fi

@@ -1,6 +1,6 @@
 novatech @ git+https://github.com/amaral-code/novatech-data-generator@v1.1.1
 soda-duckdb==4.34.0
-duckdb==1.5.6
+duckdb==2.0.1
 pandas
 pyarrow
 matplotlib

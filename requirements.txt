@@ -1,5 +1,5 @@
 novatech @ git+https://github.com/amaral-code/novatech-data-generator@v1.1.1
-soda-duckdb==4.34.0
+soda-duckdb==4.35.0
 duckdb==1.5.6
 pandas
 pyarrow
